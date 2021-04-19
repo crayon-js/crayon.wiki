@@ -47,7 +47,7 @@ bg equivalent example: `rgb` -> `bgRgb`
 | ansi3           | (0-7)                 | Yes               | `crayon.ansi3(4)("text")`          |
 | ansi4           | (0-15)                | Yes               | `crayon.ansi4(13)("text")`         |
 | ansi8           | (0-255)               | Yes               | `crayon.ansi8(158)("text")`        |
-| keyword         | (style \| bgStyle)    | No                | `crayon.keyword("olive")("text")`  |
+| keyword         | (style \| bgStyle)    | Yes               | `crayon.keyword("olive")("text")`  |
 | strip           | (string)              | No                | `crayon.strip(crayon.red("text"))` |
 | instance        | (preserve, cache)     | No                | `crayon.instance(true, '')`        |
 | clone           | (clear, addCache)     | No                | `crayon.clone(true, '')`           |
