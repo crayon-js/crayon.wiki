@@ -21,9 +21,14 @@ console.log(crayon.bgBlue.red('This is red text on blue background'))
 ```
 
 #### CSS Keywords
-Crayon supports using [css keywords](https://github.com/bahamas10/css-color-names/blob/master/css-color-names.json). <br/>
+Crayon supports using [css keywords](https://github.com/bahamas10/css-color-names/blob/master/css-color-names.json) via `@crayon.js/keywords` extension package. <br />
+Install  package and then import it instead of `crayon.js`. <br />
 In contrast to chalk you can call them directly and crayon provides full autocompletion for them.
+```bash
+npm install @crayon.js/keywords #yarn add @crayon.js/keywords
+```
 ```ts
+import crayon from '@crayon.js/keywords'
 console.log(crayon.bgKhaki.orange('This text has khaki background and orange text'))
 ```
 
@@ -79,7 +84,7 @@ You can access and modify it via `crayon.config`. <br />
 Config is **global**, this means if you modify it in whatever instance it'll affect all of them.
 ```ts
 interface CrayonConfig {
-  colorSupport: { // Automatically detects by default can be overwritten
+  colorSupport: {
     trueColor: boolean // 24bit colors (16.7m)
     highColor: boolean // 8bit colors (256)
     fourBitColor: boolean // 4bit colors (16)
@@ -94,4 +99,17 @@ interface CrayonConfig {
     log: boolean // Whether to console.log message on spotted problem
   }
 }
+```
+
+To automatically detect terminal color support you can use `@crayon.js/color-support` extension package. <br />
+Install it and then use it to detect colors.
+```bash
+npm install @crayon.js/color-support #yarn add @crayon.js/color-support
+```
+
+```ts
+import crayon from 'crayon.js' // it'll also work with @crayon.js/keywords
+import { getColorSupport } from '@crayon.js/color-support'
+
+crayon.config.colorSupport = getColorSupport()
 ```
