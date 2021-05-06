@@ -26,7 +26,6 @@ If you have encountered any error in performance measurement please open issue.
 | Chalk      | 48400      | -25%    |
 
 ## Feature set
-
 <table>
     <tr align="center">
         <th></th>
