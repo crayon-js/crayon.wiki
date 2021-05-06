@@ -8,7 +8,7 @@ If you have encountered any error in performance measurement please open issue.
 **ops/s** - operations per second, higher = better
 <br />
 
-## Performance
+## ⏱️ Performance
 ### Chaining performance
 
 | 📦 Package  | 🔧 Ops/s | 📊 Base | 🔧 Cached ops/s | 📊 Cached Base |
@@ -25,7 +25,7 @@ If you have encountered any error in performance measurement please open issue.
 | Crayon     | 63800      | 0%      |
 | Chalk      | 48400      | -25%    |
 
-## Feature set
+## 🎁 Feature set
 <table>
     <tr align="center">
         <th></th>
