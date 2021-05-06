@@ -4,8 +4,8 @@ Remember that tests were done on my PC which is not speed demon. <br />
 If you would run this script raw numbers could be different but overall *Base* shouldn't. <br />
 If you have encountered any error in performance measurement please open issue.
 
-**Base** - difference in percent of performance as to `crayon.js` <br />
-**ops/s** - operations per second
+**Base** - difference in percent of performance as to `crayon.js`, higher = better <br />
+**ops/s** - operations per second, higher = better
 <br />
 
 ## Performance
