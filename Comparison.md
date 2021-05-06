@@ -11,29 +11,29 @@ If you have encountered any error in performance measurement please open issue.
 ## Performance
 ### Chaining performance
 
-| Package     | Ops/s   | Base   | Cached ops/s | Base |
-|-------------|---------|--------|--------------|------|
-| Crayon      | 520290  | 0%     | 1728110      | 0%   |
-| Chalk       | 6993000 | 1244%  | 4518070      | 161% |
-| Ansi-colors | 307945  | -41%   | 1256280      | -28% |
-| Kleur       | 934580  | 79%    | -            | -46% |
+| 📦 Package  | 🔧 Ops/s | 📊 Base | 🔧 Cached ops/s | 📊 Cached Base |
+|-------------|----------|---------|------------------|----------------|
+| Crayon      | 520290   | 0%      | 1728110          | 0%             |
+| Chalk       | 6993000  | 1244%   | 4518070          | 161%           |
+| Ansi-colors | 307945   | -41%    | 1256280          | -28%           |
+| Kleur       | 934580   | 79%     | -                | -46%           |
 
 ### Literal templates performance
 
-| Package | Ops/s   | Base |
-|---------|---------|------|
-| Crayon  | 63800   | 0%   |
-| Chalk   | 48400   | -25% |
+| 📦 Package | 🔧 Ops/s   | 📊 Base |
+|------------|------------|---------|
+| Crayon     | 63800      | 0%      |
+| Chalk      | 48400      | -25%    |
 
 ## Feature set
 
 <table>
     <tr align="center">
         <th></th>
-        <th>crayon.js</th>
-        <th>chalk</th>
-        <th>ansi-colors</th>
-        <th>kleur</th>
+        <th>Crayon.js</th>
+        <th>Chalk</th>
+        <th>Ansi-colors</th>
+        <th>Kleur</th>
     </tr>
     <tr align="center">
         <th>Color fallback <sub><sup>(conversion)</sup></sub></th>
