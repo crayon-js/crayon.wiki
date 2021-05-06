@@ -37,14 +37,14 @@ If you have encountered any error in performance measurement please open issue.
     </tr>
     <tr align="center">
         <th>Color fallback <sub><sup>(conversion)</sup></sub></th>
-        <th>:heavy_check_mark: <br /> <sub><sup>(using extension)</sup></sub></th>
+        <th>:heavy_check_mark:</th>
         <th>:heavy_multiplication_x: <br /> <sub><sup>(only using external libs)</sup></sub></th>
         <th>:heavy_multiplication_x: <br /> <sub><sup>(only using external libs)</sup></sub></th>
         <th>:heavy_multiplication_x: <br /> <sub><sup>(only using external libs)</sup></sub></th>
     </tr>
     <tr align="center">
         <th>Color support detection</th>
-        <th>:heavy_check_mark: </th>
+        <th>:heavy_check_mark:  <br /> <sub><sup>(using extension)</sup></sub></th>
         <th>:heavy_multiplication_x: <br /> <sub><sup>(only using external libs)</sup></sub></th>
         <th>:heavy_multiplication_x: <br /> <sub><sup>(only using external libs)</sup></sub></th>
         <th>:heavy_multiplication_x: <br /> <sub><sup>(only using external libs)</sup></sub></th>
