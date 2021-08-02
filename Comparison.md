@@ -9,7 +9,7 @@ If you have encountered any error in performance measurement please open issue.
 <br />
 
 ## ⏱️ Performance
-### Chaining performance
+### 🔗 Chaining performance
 
 | 📦 Package  | 🔧 Ops/s | 📊 Base | 🔧 Cached ops/s | 📊 Cached Base |
 |-------------|----------|---------|------------------|----------------|
@@ -18,12 +18,20 @@ If you have encountered any error in performance measurement please open issue.
 | Ansi-colors | 307945   | -41%    | 1256280          | -28%           |
 | Kleur       | 934580   | 79%     | -                | -46%           |
 
-### Literal templates performance
+### 📜 Literal templates performance
 
 | 📦 Package | 🔧 Ops/s   | 📊 Base |
 |------------|------------|---------|
 | Crayon     | 63800      | 0%      |
 | Chalk      | 48400      | -25%    |
+
+## ⚖️ Package size
+| 📦 Package  | Minified Package Size                                                                                                                                                                                                                                                                                                                                                                                                   |
+|------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Crayon      | ![npm bundle size](https://img.shields.io/bundlephobia/min/crayon.js?label=📦%20crayon) <br /> <sup>+ optional packages: </sup> <br /> ![npm bundle size](https://img.shields.io/bundlephobia/min/@crayon.js/color-support?label=📦%20color-support) <br /> ![npm bundle size](https://img.shields.io/bundlephobia/min/@crayon.js/chalk-aliases?label=📦%20chalk-aliases) <br /> ![npm bundle size](https://img.shields.io/bundlephobia/min/@crayon.js/keywords?label=📦%20keywords) |
+| Chalk       | ![npm bundle size](https://img.shields.io/bundlephobia/min/chalk?label=📦%20chalk)                                                                                                                                                                                                                                                                                                                                              |
+| Ansi-colors | ![npm bundle size](https://img.shields.io/bundlephobia/min/ansi-colors?label=📦%20ansi-colors)                                                                                                                                                                                                                                                                                                                                        |
+| Kleur       | ![npm bundle size](https://img.shields.io/bundlephobia/min/kleur?label=📦%20kleur)                                                                                                                                                                                                                                                                                                                                              |
 
 ## 🎁 Feature set
 <table>
