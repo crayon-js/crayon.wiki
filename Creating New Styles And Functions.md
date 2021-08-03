@@ -48,9 +48,21 @@ addStyleFunction('alwaysBlue', (prefix: string) => `${prefix}\x1b[38;0;0;200m`);
 ## Creating crayon typings
 You can create new Crayon type which can be easily extended.
 You can import Crayon type which takes three generic type variables:
- - `S` - Styles which takes literal template e.g. `'veryGreen' | 'darkishBlue'`
- - `F` - Functions which also takes literal template, the difference is that those calls will be callable e.g. `'ansi256' | 'somethingMore'`
- - `O` - Object which takes object, this way you can expand functions with their own extended typings. e.g. `{ func: (arg1: number) => string }`
+```
+      Styles - Template Literal Type
+        example: 'gray' | 'grey'
+        default: void
+		
+      Functions - Template Literal Type
+        example: 'rainbowize' | 'somethingelse'
+        default: void
+
+      Object - object
+        example: {
+            rainbowize: (shift: number) => Crayon<Styles, Functions, Object>
+        }
+        default: void
+```
 
 Here is example of crayon.js extension
 ```ts

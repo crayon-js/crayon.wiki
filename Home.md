@@ -1,7 +1,7 @@
 ## 📖 Preamble
 Crayon provides color API which is fully compatible* with [chalk](https://github.com/chalk/chalk) API.
 <br/><br />
-<b><sub>* - if it's not please submit an issue</sub></b>
+<b><sub>* - using [`@crayon.js/chalk-aliases`](https://github.com/crayon-js/chalk-aliases) if it's not please submit an issue</sub></b>
 
 ## Installation
 ```bash
